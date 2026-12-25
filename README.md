@@ -1,7 +1,7 @@
 # Hola, soy Pablo Ignacio León Ponce 👋
 
 **Ingeniero Informático · Analista Programador · Desarrollador Full-Stack (Web, Mobile & Backend)**  
-📍 Santiago, Chile · 🌐 Español (nativo) / **Inglés avanzado**
+Chile · Español (nativo) / **Inglés avanzado**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pablo%20Ignacio%20Le%C3%B3n%20Ponce-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-ignacio-le%C3%B3n-ponce-50086822b)
 
