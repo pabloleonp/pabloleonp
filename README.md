@@ -18,6 +18,7 @@ I build end-to-end software products, from responsive web apps and Android mobil
 
 **Featured Projects**
 - **[ValdiviApp](https://github.com/pabloleonp/ValdiviApp)** ([Live Demo](https://valdiviapp.web.app)): Community emergency management platform (React Native + Expo Android app, React 19 + Vite admin dashboard, Leaflet maps, offline hydrant database, Firebase Auth, and RBAC Firestore rules).
+- **[PayFlow CL](https://github.com/pabloleonp/payflow-cl)**: Chilean e-commerce and payment operations platform (Next.js 15 App Router, strict TypeScript, Prisma, Transbank Webpay Plus REST v1.2, Idempotency-Key, optimistic-concurrency order state machine, HMAC-SHA256 signed webhooks, and Vitest).
 - **[FinFlow SaaS](https://github.com/pabloleonp/finflow-saas)**: Full-stack SMB expense and financial management SaaS (Next.js 15 App Router, strict TypeScript, Tailwind CSS, Prisma, CSV/Excel import, automated bank reconciliation, PDF/Excel reports, RBAC, Vitest + Playwright E2E, and GitHub Actions CI).
 - **[StockFlow API](https://github.com/pabloleonp/stockflow-api)**: Multi-branch inventory and order management REST API (Node.js, TypeScript, Express, PostgreSQL, Prisma, JWT + Refresh Token rotation, atomic stock transactions, OpenAPI/Swagger, Vitest + Supertest, and Docker Compose).
 
@@ -53,13 +54,19 @@ Busco integrarme a equipos de tecnología donde pueda aportar desde el primer d�
 - **Backoffice (`/admin`) y portal público:** React 19 + Vite, mapa en tiempo real (`react-leaflet`), analítica territorial (Recharts) y bitácora de auditoría.
 - **Backend y seguridad:** Firebase Auth (Email + Google OAuth 2.0), Cloud Firestore con reglas declarativas RBAC (`firestore.rules`), Firebase Hosting y GitHub Actions CI.
 
-### 2. [FinFlow SaaS](https://github.com/pabloleonp/finflow-saas)
+### 2. [PayFlow CL](https://github.com/pabloleonp/payflow-cl)
+**Plataforma de e-commerce y operaciones de pago para Chile con Transbank Webpay Plus REST v1.2.**
+- **Arquitectura:** Next.js 15 (App Router), React 19, TypeScript estricto, Tailwind CSS 4, Prisma y Zod.
+- **Ingeniería transaccional:** integración con Webpay Plus REST v1.2 (4 escenarios de retorno y simulador local), idempotencia estricta (`Idempotency-Key` con SHA-256), máquina de estados con concurrencia optimista (`Order.version`), webhooks firmados HMAC-SHA256 con protección anti-replay y reembolsos totales/parciales.
+- **Dominio chileno y pruebas:** montos en CLP con IVA 19%, validación de RUT (Módulo 11) y suite de 17 tests automatizados en Vitest.
+
+### 3. [FinFlow SaaS](https://github.com/pabloleonp/finflow-saas)
 **Dashboard SaaS Full-Stack para control de gastos y finanzas de PyMEs.**
 - **Arquitectura:** Next.js 15 (App Router), TypeScript estricto, Tailwind CSS y Prisma.
 - **Funcionalidades clave:** importación CSV/Excel, motor de conciliación bancaria automática, exportación de reportes a PDF/Excel y control de acceso basado en roles (RBAC).
 - **Calidad:** pruebas unitarias (Vitest), pruebas End-to-End (Playwright) y pipeline CI en GitHub Actions.
 
-### 3. [StockFlow API](https://github.com/pabloleonp/stockflow-api)
+### 4. [StockFlow API](https://github.com/pabloleonp/stockflow-api)
 **API REST multi-sucursal para gestión de inventario y pedidos.**
 - **Arquitectura:** Node.js, TypeScript, Express, PostgreSQL y Prisma ORM.
 - **Ingeniería y operación:** autenticación JWT con rotación de refresh tokens, transacciones atómicas anti-sobreventa, documentación interactiva con Swagger/OpenAPI, pruebas automatizadas con Vitest + Supertest y contenerización con Docker.
@@ -72,7 +79,7 @@ Busco integrarme a equipos de tecnología donde pueda aportar desde el primer d�
 | :--- | :--- |
 | **Lenguajes** | TypeScript, JavaScript, Python, SQL, Java, C# / .NET |
 | **Frontend y Mobile** | React, Next.js (App Router), React Native, Expo, Vite, Tailwind CSS, Leaflet, Recharts |
-| **Backend y Bases de Datos** | Node.js, Express, Prisma ORM, PostgreSQL, Firebase (Auth, Cloud Firestore, Hosting), REST APIs, JWT, RBAC, Swagger/OpenAPI |
+| **Backend y Bases de Datos** | Node.js, Express, Prisma ORM, PostgreSQL, Firebase (Auth, Cloud Firestore, Hosting), REST APIs, Transbank Webpay Plus, JWT, RBAC, Webhooks HMAC, Swagger/OpenAPI |
 | **Datos y BI** | Microsoft Power BI, Visualización de Datos, Excel |
 | **Testing, CI/CD y DevOps** | Playwright (E2E), Vitest, Supertest, Oxlint, Docker, GitHub Actions, Git, EAS Updates (OTA) |
 
