@@ -1,7 +1,7 @@
 # Hola, soy Pablo Ignacio León Ponce 👋
 
 **Ingeniero Informático · Analista Programador · Desarrollador Full-Stack (Web, Mobile & Backend)**  
-📍 Santiago, Chile · 🌐 Español (nativo) / **Inglés avanzado**
+Chile · Español (nativo) / **Inglés avanzado**
 
 Profesional TI con formación en ingeniería de software, análisis de datos y telecomunicaciones. Construyo aplicaciones completas de principio a fin — desde interfaces web y apps móviles hasta APIs REST, bases de datos SQL/NoSQL, pruebas automatizadas y despliegue en producción.
 
