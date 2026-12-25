@@ -14,7 +14,7 @@ Santiago, Chile · Español (nativo) / **Inglés avanzado**
 **Computer Engineer · Software Analyst & Programmer · Full-Stack Developer (Web, Mobile & Backend)**  
 📍 Santiago, Chile · 🌐 Spanish (native) / **Advanced English**
 
-I build end-to-end software products — from responsive web apps and Android mobile applications to production-ready REST APIs, relational/NoSQL databases, automated test suites, and CI/CD pipelines.
+I build end-to-end software products from responsive web apps and Android mobile applications to production-ready REST APIs, relational/NoSQL databases, automated test suites, and CI/CD pipelines.
 
 **Featured Projects**
 - **[ValdiviApp](https://github.com/pabloleonp/ValdiviApp)** ([Live Demo](https://valdiviapp.web.app)): Community emergency management platform (React Native + Expo Android app, React 19 + Vite admin dashboard, Leaflet maps, offline hydrant database, Firebase Auth & RBAC Firestore rules).
