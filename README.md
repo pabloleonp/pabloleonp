@@ -1,6 +1,6 @@
 # Hola, soy Pablo Ignacio León Ponce 👋
 
-**Desarrollador Full-Stack (Web, Mobile & Backend)** desde **Valdivia, Chile**.  
+**Desarrollador Full-Stack (Web, Mobile & Backend)** desde **Chile**.  
 Construyo aplicaciones completas de principio a fin — desde interfaces web y apps móviles hasta APIs REST, bases de datos relacionales/NoSQL, pruebas automatizadas y despliegue en producción.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pablo%20Ignacio%20Le%C3%B3n%20Ponce-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-ignacio-le%C3%B3n-ponce-50086822b)
