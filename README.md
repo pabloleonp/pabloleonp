@@ -1,4 +1,4 @@
-# Hola, soy Pablo Ignacio León Ponce 👋
+# Hola, soy Pablo Ignacio León Ponce
 
 Desarrollador de software enfocado en aplicaciones **Web y Mobile** desde **Valdivia, Chile**. Me interesa construir productos completos y útiles que resuelvan problemas reales, cuidando la arquitectura, la seguridad y la experiencia de usuario.
 
