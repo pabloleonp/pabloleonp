@@ -13,7 +13,7 @@ Soy **Ingeniero Informático y Analista Programador** titulado en INACAP, con ba
 
 Mi formación y trayectoria laboral en distintas áreas me han permitido desarrollar un perfil versátil y práctico, combinando criterios de ingeniería de software y seguridad con habilidades clave como **gestión del tiempo, capacidad de investigación, monitoreo de sistemas y foco en las necesidades reales del usuario y del negocio**.
 
-Busco integrarme a equipos de tecnología donde pueda aportar desde el primer día en el desarrollo de productos confiables, escalables y mantenibles — tanto en **español como en inglés**.
+Busco integrarme a equipos de tecnología donde pueda aportar desde el primer día en el desarrollo de productos confiables, escalables y mantenibles tanto en **español como en inglés**.
 
 ### Qué aporto a un equipo
 - **Visión end-to-end:** capacidad para moverme entre frontend, mobile, backend, bases de datos y despliegue sin perder de vista la arquitectura general.
