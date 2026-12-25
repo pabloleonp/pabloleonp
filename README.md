@@ -1,11 +1,25 @@
-# Hola, soy Pablo Ignacio León Ponce
+# Hola, soy Pablo Ignacio León Ponce 👋
 
 **Ingeniero Informático · Analista Programador · Desarrollador Full-Stack (Web, Mobile & Backend)**  
-Chile · Español (nativo) / **Inglés avanzado**
-
-Profesional TI con formación en ingeniería de software, análisis de datos y telecomunicaciones. Construyo aplicaciones completas de principio a fin  desde interfaces web y apps móviles hasta APIs REST, bases de datos SQL/NoSQL, pruebas automatizadas y despliegue en producción.
+📍 Santiago, Chile · 🌐 Español (nativo) / **Inglés avanzado**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pablo%20Ignacio%20Le%C3%B3n%20Ponce-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-ignacio-le%C3%B3n-ponce-50086822b)
+
+---
+
+## Sobre mí
+
+Soy **Ingeniero Informático y Analista Programador** titulado en INACAP, con base técnica previa en **Telecomunicaciones** y especialización en desarrollo **Full-Stack JavaScript/TypeScript** y análisis de datos. Me enfoco en diseñar y construir soluciones completas de principio a fin: desde interfaces web y aplicaciones móviles hasta APIs REST, bases de datos SQL/NoSQL, pruebas automatizadas y despliegue en producción.
+
+Mi formación y trayectoria laboral en distintas áreas me han permitido desarrollar un perfil versátil y práctico, combinando criterios de ingeniería de software y seguridad con habilidades clave como **gestión del tiempo, capacidad de investigación, monitoreo de sistemas y foco en las necesidades reales del usuario y del negocio**.
+
+Busco integrarme a equipos de tecnología donde pueda aportar desde el primer día en el desarrollo de productos confiables, escalables y mantenibles — tanto en **español como en inglés**.
+
+### Qué aporto a un equipo
+- **Visión end-to-end:** capacidad para moverme entre frontend, mobile, backend, bases de datos y despliegue sin perder de vista la arquitectura general.
+- **Calidad y buenas prácticas:** experiencia implementando pruebas automatizadas (Playwright E2E, Vitest), linters, CI con GitHub Actions, documentación OpenAPI/Swagger y control de acceso RBAC.
+- **Enfoque analítico y orientado a datos:** manejo de SQL, Python, Power BI y visualización de datos para tomar decisiones basadas en evidencia.
+- **Adaptabilidad y aprendizaje rápido:** acostumbrado a investigar, documentar y llevar proyectos propios hasta producción.
 
 ---
 
