@@ -1,4 +1,4 @@
-# Hola, soy Pablo Ignacio León Ponce 👋
+# Hola, soy Pablo Ignacio León Ponce
 
 **Ingeniero Informático · Analista Programador · Desarrollador Full-Stack (Web, Mobile & Backend)**  
 Chile · Español (nativo) / **Inglés avanzado**
